@@ -43,3 +43,22 @@ Este módulo ofrece carga, listado, descarga y eliminación segura de archivos c
 - No modifiques la tabla `usuarios` existente.
 - Mantén el sistema de login actual y conecta este módulo al mismo `login.php`.
 - Verifica que `$_SESSION['usuario_id']` y `$_SESSION['rol']` existan en el login.
+
+## Para pruebas Docente UTPL
+
+- Se creo un usuario para la docente pueda realizar pruebas 
+- correo: datorres@utpl.edu.ec
+- Contraseña: 12345678
+- Otro usuario de prueba:
+- correo: docente@utpl.edu.ec
+- Contraseña: 12345678
+
+## Link repositorio GitHub
+
+- 
+
+## Link video
+
+- https://www.youtube.com/watch?v=YrEtVUX9XOk 
+
+
